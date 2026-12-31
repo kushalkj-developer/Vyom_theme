@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- OneOS exact brand & surface tokens copied from app-android/app/src/full/res/values/ -->
+    <color name="oneos_blue">#1C5FD6</color>
+    <color name="oneos_purple">#5B3FCB</color>
+    <color name="oneos_blue_on_black">#8FB4FF</color>
+    <color name="oneos_primary">#1C5FD6</color>
+    <color name="oneos_primary_dark">#2F6FE0</color>
+    <color name="oneos_primary_text_dark">#6E9BFF</color>
+    <color name="oneos_page_light">#F6F6F6</color>
+    <color name="oneos_page_dark">#000000</color>
+    <color name="oneos_preboot_dark">#010102</color>
+    <color name="oneos_card_dark">#17171A</color>
+    <color name="oneos_splash_text">#FAFAFA</color>
+    <color name="oneos_splash_text_secondary">#B3B3B3</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "OneOS",
+  "description": "Cloned fahadalijaved/OneOS repository (unchanged source files and Android project).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
